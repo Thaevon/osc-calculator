@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "osc-calculator",
+  "version": "${version}",
+  "name": "OSC CE MK3 Calculator",
+  "description": "Targeting dashboard and timer for TK.Paarmaa's Orbital Strike Cannon - Compact Edition MK3.",
+  "environment": "client",
+  "entrypoints": { "client": ["osc.OscClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
